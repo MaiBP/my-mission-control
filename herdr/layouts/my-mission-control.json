@@ -25,7 +25,7 @@
               "id": "spaces",
               "type": "block",
               "content": {
-                "mod": "my-spaces"
+                "mod": "spaces"
               },
               "size": {
                 "weight": 1
@@ -277,7 +277,7 @@
   ],
   "theme": {
     "light": "paper",
-    "dark": "modern-dark"
+    "dark": "graphite"
   },
   "preview": "layouts/my-mission-control.svg"
 }
